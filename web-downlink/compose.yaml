@@ -1,0 +1,41 @@
+services:
+  downlink:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # 国内镜像站；也可在命令前设置 BASE 环境变量覆盖。
+        BASE: "${BASE:-docker.m.daocloud.io/library/python:3.12-alpine}"
+    image: downlink-traffic:1.0.0
+    container_name: downlink-traffic
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    mem_limit: 256m
+    memswap_limit: 256m
+    pids_limit: 128
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 15s
+    environment:
+      TZ: Asia/Shanghai
+      DATA_DIR: /data
+      # 改端口：在 .env 或 shell 里设置 WEB_PORT。
+      WEB_PORT: "${WEB_PORT:-8686}"
+      # 网页登录：群晖账号 + 两步验证；支持可选同主机兼容认证服务（PHOTO_FM_URL），
+      # 不可达或未开启时自动回退至本机 DSM 登录（host 网络）。
+      WEB_ALLOWED_USER: "${WEB_ALLOWED_USER:-admin}"
+      PHOTO_FM_URL: "${PHOTO_FM_URL:-http://127.0.0.1:8768}"
+      DSM_URL: "${DSM_URL:-http://127.0.0.1:5000}"
+    volumes:
+      - ./data:/data
+      # 网盘备份调度器：状态只读（网页看），请求读写（网页写、调度器取走）。
+      # NAS 上这两个目录由部署时创建；不存在时网页“网盘备份”页签显示未连接，
+      # 刷下行其他功能不受影响。
+      - /volume1/docker/backupctl/status:/backupctl/status:ro
+      - /volume1/docker/backupctl/requests:/backupctl/requests
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"

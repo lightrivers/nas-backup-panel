@@ -1,0 +1,65 @@
+{
+  "phase": 1,
+  "scheduling_enabled": false,
+  "paths": {
+    "backupctl": "/volume1/docker/backupctl",
+    "nasbackup": "/volume1/docker/nasbackup",
+    "packer_dir": "/volume1/docker/packer",
+    "staging": "/volume1/backup_staging",
+    "volume": "/volume1",
+    "docker": "/usr/local/bin/docker",
+    "smartctl": "/usr/bin/smartctl",
+    "tailscale": "/var/packages/Tailscale/target/bin/tailscale"
+  },
+  "notify": {
+    "task_id": 20,
+    "cooldown_seconds": 60,
+    "retry_backoff_seconds": [300, 900, 3600]
+  },
+  "alerts": {
+    "confirm_seconds": 0,
+    "resolve_seconds": 180,
+    "renotify_seconds": 21600,
+    "max_per_hour": 6
+  },
+  "system_dirs": [
+    "docker",
+    "backup_staging",
+    "@eaDir",
+    "#recycle",
+    "#snapshot"
+  ],
+  "thresholds": {
+    "disk_avail_yellow_gib": 300,
+    "disk_avail_red_gib": 100,
+    "stuck_minutes": 15,
+    "stuck_tx_bytes_per_s": 300000,
+    "slow_bytes_per_s": 1500000,
+    "slow_nights": 2,
+    "openlist_mem_yellow_mib": 1536,
+    "outbox_yellow_gib": 150,
+    "inc_backlog_gib": 20
+  },
+  "times": {
+    "tree_scan": "19:30",
+    "cookie_check": "18:00",
+    "daily_digest": "09:30",
+    "smart_check": "09:00"
+  },
+  "auto_skip_bad_package": true,
+  "stuck_auto_retry": 1,
+  "stuck_retry_wait_minutes": 10,
+  "inc": {
+    "enabled": true,
+    "max_first_gib": 300,
+    "backlog_days": 35,
+    "estimate_max_age_hours": 24,
+    "late_hours": 4
+  },
+  "upload_extra_args": [
+    "--backlog-gib",
+    "300",
+    "--pending-days",
+    "30"
+  ]
+}

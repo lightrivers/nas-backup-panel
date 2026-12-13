@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+bili_auth.json
+*.pw
+rclone.conf
+
+# Runtime configs & generated NAS state
+config.json
+schedule.json
+batches.json
+data/
+status/
+requests/
+state/
+backups/
+*.log
+*.log.*
+*.lock
+*.started
+*.tmp
+
+# Backups & editor/OS artifacts
+*.bak
+*.bak_*
+*.before-*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
