@@ -1,0 +1,129 @@
+{
+  "shares": [
+    "photo",
+    "projects",
+    "study",
+    "Document"
+  ],
+  "full": {
+    "full-photo-01": [
+      "photo/album_a",
+      "photo/Thumbs.db",
+      "photo/_trash_old",
+      "photo/images",
+      "photo/common",
+      "photo/inbox",
+      "photo/banner_template.png",
+      "photo/mobile_pics"
+    ],
+    "full-photo-02": [
+      "photo/mobile_album",
+      "photo/mobile_album_old",
+      "photo/daily",
+      "photo/gallery/2005-2013_archive",
+      "photo/gallery/2016-2019_archive",
+      "photo/gallery/2020-2024_archive/20200101_event_a",
+      "photo/gallery/2020-2024_archive/20200201_event_b",
+      "photo/gallery/2020-2024_archive/20200301_event_c"
+    ],
+    "full-photo-03": [
+      "photo/gallery/2020-2024_archive/20200401_trip_a",
+      "photo/gallery/2020-2024_archive/20200414",
+      "photo/gallery/2020-2024_archive/20200419",
+      "photo/gallery/2020-2024_archive/20200425",
+      "photo/gallery/2020-2024_archive/20200501",
+      "photo/gallery/2020-2024_archive/20200510_park",
+      "photo/gallery/2020-2024_archive/20200521_drone"
+    ],
+    "full-data-02": [
+      "study/high_school",
+      "study/courses/style_guide_2015.pdf",
+      "study/courses/answer_cover.docx",
+      "study/courses/report_01.docx",
+      "study/courses/report_01.pdf",
+      "study/courses/cover_page.docx",
+      "study/courses/elective_catalog.pdf",
+      "study/courses/all_materials",
+      "study/courses/assignment_02.pdf",
+      "study/courses/declaration_form.pdf",
+      "study/courses/programme_handbook.pdf",
+      "study/courses/certificate_01.pdf",
+      "study/courses/Thumbs.db",
+      "study/courses/writing_guide.pdf",
+      "study/courses/academic_calendar_2022.pdf",
+      "study/courses/academic_calendar_2021.pdf",
+      "study/courses/_trash_old",
+      "study/courses/semesters/math",
+      "study/courses/semesters/chemistry",
+      "study/courses/semesters/term_2020_04",
+      "study/courses/semesters/term_2020_09",
+      "study/courses/semesters/term_2021_02",
+      "study/courses/semesters/term_2021_04",
+      "study/courses/semesters/term_2021_09",
+      "study/courses/semesters/term_2022_02"
+    ],
+    "full-data-03": [
+      "study/courses/semesters/term_2022_04",
+      "study/courses/semesters/term_2022_09",
+      "study/courses/semesters/term_2023_02"
+    ],
+    "full-data-04": [
+      "study/courses/semesters/term_2023_04",
+      "study/courses/semesters/term_2023_09",
+      "study/courses/enrollment_record.pdf",
+      "study/courses/campus_notes",
+      "study/courses/orientation_slides.pptx",
+      "Document/archive",
+      "Document/learning",
+      "Document/recovery_notes",
+      "Document/templates",
+      "Document/career"
+    ],
+    "full-data-01": [
+      "projects/prototype_alpha",
+      "projects/Thumbs.db",
+      "projects/engine_demo_v2",
+      "projects/ue_templates",
+      "projects/unity_templates",
+      "projects/_trash_old",
+      "projects/team_demo",
+      "projects/narrative_game",
+      "projects/coursework",
+      "projects/maze_demo",
+      "projects/design_docs",
+      "projects/shared_assets",
+      "projects/rhythm_template"
+    ],
+    "full-photo-04": [
+      "photo/gallery/2020-2024_archive/20200608_travel",
+      "photo/gallery/2020-2024_archive/20200721_trip",
+      "photo/gallery/2020-2024_archive/20200812_meetup",
+      "photo/gallery/2020-2024_archive/20210321_celebration",
+      "photo/gallery/2020-2024_archive/20210404",
+      "photo/gallery/2020-2024_archive/20210418",
+      "photo/gallery/2020-2024_archive/20210611_desk",
+      "photo/gallery/2020-2024_archive/20211214_aerial"
+    ],
+    "full-photo-05": [
+      "photo/gallery/2020-2024_archive/20220215_sunset",
+      "photo/gallery/2020-2024_archive/20220304_sunrise",
+      "photo/gallery/2020-2024_archive/20230727_graduation",
+      "photo/gallery/2020-2024_archive/20230728_flight",
+      "photo/gallery/2024_series/.DS_Store",
+      "photo/gallery/2024_series/20240120_weekend"
+    ],
+    "full-photo-06": [
+      "photo/gallery/2024_series/20240519_roadtrip",
+      "photo/gallery/2024_series/20250720_match",
+      "photo/gallery/2024_series/20251105_mountain",
+      "photo/gallery/2024_series/20251115_coast"
+    ],
+    "full-photo-07": [
+      "photo/gallery/2024_series/20251118_sunrise",
+      "photo/gallery/2024_series/20260511_tour",
+      "photo/gallery/Thumbs.db",
+      "photo/gallery/favorites",
+      "photo/stickers"
+    ]
+  }
+}

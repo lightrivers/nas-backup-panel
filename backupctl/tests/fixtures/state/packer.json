@@ -1,0 +1,17 @@
+{
+  "inc_since": 1793666133.871785,
+  "last_pack": {
+    "bytes": 45724307954,
+    "created": "2026-11-20T12:00:05+00:00",
+    "elapsed": 7550.73,
+    "files": 1805,
+    "kind": "full",
+    "package": "full-photo-03",
+    "skipped": {
+      "excluded_dirs": 15,
+      "other": 0,
+      "symlinks": 0
+    },
+    "volumes": 22
+  }
+}

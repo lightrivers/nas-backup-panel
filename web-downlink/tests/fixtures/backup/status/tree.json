@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-22T19:30:00+08:00",
+  "scan_seconds": 312,
+  "shares": [
+    {
+      "name": "photo",
+      "mounted_in_packer": true,
+      "excluded_by_user": false,
+      "bytes": 400000000000,
+      "files": 50000,
+      "coverage": "partial",
+      "children": [
+        {"path": "photo/gallery", "bytes": 210000000000, "files": 31000, "coverage": "partial", "packages": [], "children": [
+          {"path": "photo/gallery/2020-2024_archive", "bytes": 150000000000, "files": 22000, "coverage": "partial", "packages": ["full-photo-04"], "children": null},
+          {"path": "photo/gallery/2025", "bytes": 60000000000, "files": 9000, "coverage": "uncovered", "packages": [], "children": null}
+        ]},
+        {"path": "photo/album_a", "bytes": 120000000000, "files": 18000, "coverage": "covered", "packages": ["full-photo-01"], "children": null},
+        {"path": "photo/手机截图", "bytes": 70000000000, "files": 10000, "coverage": "partial", "packages": [], "children": null}
+      ]
+    },
+    {
+      "name": "study",
+      "mounted_in_packer": true,
+      "excluded_by_user": false,
+      "bytes": 90000000000,
+      "files": 12000,
+      "coverage": "partial",
+      "children": [
+        {"path": "study/courses", "bytes": 50000000000, "files": 6000, "coverage": "covered", "packages": ["full-data-02"], "children": null},
+        {"path": "study/grad", "bytes": 40000000000, "files": 6000, "coverage": "covered", "packages": ["full-data-03"], "children": null}
+      ]
+    },
+    {
+      "name": "ideas",
+      "mounted_in_packer": false,
+      "excluded_by_user": false,
+      "bytes": 12884901888,
+      "files": 900,
+      "coverage": "uncovered",
+      "children": null
+    }
+  ],
+  "missing_entries": [
+    {
+      "package": "full-photo-04",
+      "entry": "photo/gallery/2020-2024_archive/20200721_trip",
+      "candidates": ["photo/gallery/2020/20200721_trip"]
+    }
+  ],
+  "uncovered": [
+    {"path": "ideas", "bytes": 12884901888, "files": 900, "kind": "share"},
+    {"path": "photo/gallery/2025", "bytes": 60000000000, "files": 9000, "kind": "dir"}
+  ]
+}

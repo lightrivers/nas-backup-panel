@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-11-22T17:00:06.147934+00:00",
+  "last_run": {
+    "at": "2026-11-22T17:00:06.147934+00:00",
+    "ok": true,
+    "errors": []
+  },
+  "last_ok_at": "2026-11-22T17:00:06.147934+00:00",
+  "first_fail_at": null,
+  "pending": [],
+  "outbox_bytes": 2493850,
+  "oldest_pending_at": null,
+  "alerts": [],
+  "manual_done": {},
+  "index": {
+    "sha256": "f4608588741e59cf8ece017815586dc2c219efe82867ceb02c242f382a87390a",
+    "uploaded_at": "2026-11-20T17:00:04.379343+00:00"
+  },
+  "last_spotcheck": null,
+  "last_partial": {
+    "package": "full-photo-02",
+    "at": "2026-11-20T17:00:04.379343+00:00"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-23T09:30:00+08:00",
+  "agent": {
+    "version": "1.0.0",
+    "started_at": "2026-11-20T08:00:00+08:00",
+    "heartbeat_at": "2026-11-23T09:30:00+08:00",
+    "scheduling_enabled": false,
+    "phase": 1
+  },
+  "health": {
+    "overall": "red",
+    "items": [
+      {"key": "upload", "label": "上传", "level": "green", "text": "昨晚传完 full-data-02"},
+      {"key": "cookie", "label": "夸克登录", "level": "green", "text": "18:00 预检通过"},
+      {"key": "disk", "label": "磁盘", "level": "green", "text": "剩余 2.4 TiB"},
+      {"key": "smart", "label": "硬盘健康", "level": "yellow", "text": "sata2 读不到 SMART"},
+      {"key": "tailscale", "label": "Tailscale", "level": "green", "text": "在线"},
+      {"key": "containers", "label": "容器", "level": "green", "text": "openlist 21 MiB"},
+      {"key": "batches", "label": "批次路径", "level": "red", "text": "full-photo-04 缺 1 项"},
+      {"key": "coverage", "label": "覆盖", "level": "yellow", "text": "3 个共享未进打包"},
+      {"key": "verify", "label": "回读核对", "level": "grey", "text": "未开始"},
+      {"key": "agent", "label": "调度器", "level": "green", "text": "运行中"}
+    ]
+  },
+  "alerts": [
+    {
+      "id": "batch_path_missing:full-photo-04",
+      "code": "batch_path_missing",
+      "level": "red",
+      "title": "full-photo-04 有 1 个源路径不存在",
+      "detail": "该包 11-27 20:00 前后轮到打包，会被自动跳过",
+      "advice": "到 打包规则 页重排这个包",
+      "link_tab": "batches",
+      "first_seen": "2026-11-22T19:30:00+08:00",
+      "last_seen": "2026-11-23T09:30:00+08:00",
+      "muted_until": null
+    },
+    {
+      "id": "uncovered:ideas",
+      "code": "uncovered",
+      "level": "yellow",
+      "title": "共享 ideas 没有进打包",
+      "detail": "约 12 GiB",
+      "advice": "在 打包规则 页加入某个包，或标记不备份",
+      "link_tab": "batches",
+      "first_seen": "2026-11-21T19:30:00+08:00",
+      "last_seen": "2026-11-23T09:30:00+08:00",
+      "muted_until": null
+    }
+  ],
+  "tonight": {
+    "pack": {
+      "at": "2026-11-23T20:00:00+08:00",
+      "package": "full-data-03",
+      "est_bytes": 51200000000,
+      "skipped": ["full-photo-04"],
+      "reason": null
+    },
+    "upload": {
+      "at": "2026-11-24T01:00:00+08:00",
+      "max_hours": 7,
+      "bwlimit": "",
+      "packages": ["full-data-03"],
+      "est_bytes": 51200000000,
+      "est_bytes_per_s": 6800000,
+      "paused": false
+    }
+  },
+  "running": {
+    "kind": "pack",
+    "package": "full-data-03",
+    "started_at": "2026-11-23T09:20:00+08:00",
+    "done_bytes": 12000000000,
+    "total_bytes": 51200000000,
+    "percent": 23.4,
+    "bytes_per_s": 41000000,
+    "eta_seconds": 950,
+    "files_done": 320,
+    "files_total": 1400,
+    "last_progress_at": "2026-11-23T09:29:40+08:00",
+    "stuck": false
+  },
+  "totals": {
+    "packages_total": 10,
+    "uploaded": 3,
+    "in_outbox": 1,
+    "to_pack": 6,
+    "skipped": 0,
+    "uploaded_bytes": 254179447891
+  },
+  "ratio": null
+}

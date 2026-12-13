@@ -1,0 +1,24 @@
+[2026-11-02 19:51:33] pick_pack: pending_in_outbox=0
+[2026-11-02 19:51:33] DRY_RUN: 将打包 full-photo-01
+[2026-11-03 08:35:01] pick_pack: pending_in_outbox=0
+[2026-11-03 08:35:01] 开始打包 full-photo-01
+[2026-11-03 08:35:28] pick_pack: pending_in_outbox=0
+[2026-11-03 08:35:28] 开始打包 full-photo-01
+[2026-11-03 20:00:02] pick_pack: pending_in_outbox=1
+[2026-11-03 20:00:02] 开始打包 full-photo-02
+[2026-11-15 20:00:13] pick_pack: pending_in_outbox=2
+[2026-11-15 20:00:13] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-16 20:00:01] pick_pack: pending_in_outbox=2
+[2026-11-16 20:00:01] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-17 20:00:01] pick_pack: pending_in_outbox=2
+[2026-11-17 20:00:01] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-18 20:00:01] pick_pack: pending_in_outbox=2
+[2026-11-18 20:00:01] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-19 20:00:01] pick_pack: pending_in_outbox=2
+[2026-11-19 20:00:01] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-20 20:00:01] pick_pack: pending_in_outbox=1
+[2026-11-20 20:00:01] 开始打包 full-photo-03
+[2026-11-21 20:00:01] pick_pack: pending_in_outbox=2
+[2026-11-21 20:00:01] outbox 未上传包 >= 2，跳过本次打包
+[2026-11-22 20:00:01] pick_pack: pending_in_outbox=0
+[2026-11-22 20:00:01] 开始打包 full-photo-04

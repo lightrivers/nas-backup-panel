@@ -14,16 +14,17 @@ bili_auth.json
 *.pw
 rclone.conf
 
-# Runtime configs & generated NAS state
+# Runtime configs & generated NAS state (keep tests/fixtures/ tracked)
 config.json
 schedule.json
-batches.json
-data/
-status/
-requests/
-state/
-backups/
+/backupctl/batches.json
+/backupctl/status/
+/backupctl/requests/
+/backupctl/state/
+/backupctl/backups/
+/web-downlink/data/
 *.log
+!**/tests/fixtures/**/*.log
 *.log.*
 *.lock
 *.started

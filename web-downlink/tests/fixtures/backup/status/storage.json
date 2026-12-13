@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-23T09:20:00+08:00",
+  "volume": {"path": "/volume1", "total": 4000000000000, "used": 1600000000000, "avail": 2400000000000},
+  "staging": {
+    "outbox_total": 51200000000,
+    "outbox_packages": [
+      {"name": "full-photo-03", "bytes": 51200000000, "files": 1400}
+    ],
+    "index_bytes": 1048576,
+    "state_bytes": 8388608,
+    "tmp_bytes": 0,
+    "openlist_temp_bytes": 0
+  },
+  "next_pack": {
+    "package": "full-data-03",
+    "est_bytes": 51200000000,
+    "need_bytes": 58880000000,
+    "enough": true
+  },
+  "remote": {
+    "listed_at": "2026-11-23T04:30:00+08:00",
+    "root": "NAS备份",
+    "packages": [
+      {"name": "full-photo-01", "files": 81, "bytes": 105105173878, "partial_files": 0},
+      {"name": "full-data-02", "files": 50, "bytes": 49152000000, "partial_files": 0}
+    ],
+    "total_bytes": 154257173878,
+    "quota": null,
+    "compare": {
+      "ok": true,
+      "missing": [],
+      "extra": [],
+      "size_mismatch": []
+    }
+  }
+}

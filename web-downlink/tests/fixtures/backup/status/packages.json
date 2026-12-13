@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-23T09:30:00+08:00",
+  "packages": [
+    {
+      "name": "full-photo-01",
+      "kind": "full",
+      "order": 1,
+      "state": "uploaded",
+      "entries": ["photo/album_a", "photo/gallery"],
+      "missing_entries": [],
+      "bytes": 105105173878,
+      "files": 12100,
+      "volumes": 49,
+      "packed_at": "2026-11-18T21:30:00+08:00",
+      "upload_first_at": "2026-11-19T01:00:00+08:00",
+      "uploaded_at": "2026-11-20T03:20:00+08:00",
+      "verify": {
+        "size": "ok",
+        "size_at": "2026-11-20T03:25:00+08:00",
+        "remote_list": "ok",
+        "remote_list_at": "2026-11-20T04:00:00+08:00",
+        "spot": null,
+        "spot_at": null
+      },
+      "last_error": null
+    },
+    {
+      "name": "full-data-02",
+      "kind": "full",
+      "order": 2,
+      "state": "uploaded",
+      "entries": ["study/courses", "Document"],
+      "missing_entries": [],
+      "bytes": 49152000000,
+      "files": 47,
+      "volumes": 24,
+      "packed_at": "2026-11-20T22:10:00+08:00",
+      "upload_first_at": "2026-11-21T01:00:00+08:00",
+      "uploaded_at": "2026-11-23T04:10:00+08:00",
+      "verify": {
+        "size": "ok",
+        "size_at": "2026-11-23T04:12:00+08:00",
+        "remote_list": null,
+        "remote_list_at": null,
+        "spot": null,
+        "spot_at": null
+      },
+      "last_error": null
+    },
+    {
+      "name": "full-data-03",
+      "kind": "full",
+      "order": 3,
+      "state": "packing",
+      "entries": ["study/grad"],
+      "missing_entries": [],
+      "bytes": 51200000000,
+      "files": null,
+      "volumes": null,
+      "packed_at": null,
+      "upload_first_at": null,
+      "uploaded_at": null,
+      "verify": {
+        "size": null,
+        "size_at": null,
+        "remote_list": null,
+        "remote_list_at": null,
+        "spot": null,
+        "spot_at": null
+      },
+      "last_error": null
+    },
+    {
+      "name": "full-photo-04",
+      "kind": "full",
+      "order": 4,
+      "state": "path_missing",
+      "entries": ["photo/gallery/2020-2024_archive/20200721_trip"],
+      "missing_entries": ["photo/gallery/2020-2024_archive/20200721_trip"],
+      "bytes": 30000000000,
+      "files": null,
+      "volumes": null,
+      "packed_at": null,
+      "upload_first_at": null,
+      "uploaded_at": null,
+      "verify": {
+        "size": null,
+        "size_at": null,
+        "remote_list": null,
+        "remote_list_at": null,
+        "spot": null,
+        "spot_at": null
+      },
+      "last_error": null
+    }
+  ]
+}

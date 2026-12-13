@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-23T09:30:00+08:00",
+  "upload": [
+    "=== 2026-11-23 01:00:01 upload ===",
+    "2026/11/23 01:00:04 INFO  : uploading full-data-02 to quark:NAS备份/full-data-02",
+    "2026/11/23 04:10:55 INFO  : full-data-02.vol023+7.par2: Copied (new)",
+    "2026/11/23 04:11:02 INFO  : _INDEX uploaded and verified (3 files)",
+    "2026/11/23 04:11:05 INFO  : upload completed"
+  ],
+  "pack": [
+    "=== 2026-11-22 20:00:01 pack ===",
+    "[2026-11-22 20:00:01] 开始打包 full-photo-04",
+    "error: source path does not exist: photo/gallery/2020-2024_archive/20200721_trip",
+    "packer failed with exit code 1"
+  ],
+  "agent": [
+    "2026-11-23 09:30:00 INFO 采集完成：overview / health / storage",
+    "2026-11-23 09:30:00 WARNING 路径检查：full-photo-04 缺 1 项"
+  ],
+  "audit": [
+    {"at": "2026-11-20T22:10:00+08:00", "action": "apply_batches", "from_ip": "192.168.2.168", "status": "done", "message": "photo-04 删 1 项"},
+    {"at": "2026-11-22T18:00:03+08:00", "action": "run_cookie_check", "from_ip": "192.168.2.168", "status": "done", "message": "预检通过"}
+  ]
+}

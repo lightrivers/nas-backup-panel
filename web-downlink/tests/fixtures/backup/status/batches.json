@@ -1,0 +1,9 @@
+{
+  "shares": ["photo", "study", "Document", "ideas"],
+  "full": {
+    "full-photo-01": ["photo/album_a", "photo/gallery/2020-2024_archive"],
+    "full-photo-02": ["photo/手机截图"],
+    "full-data-02": ["study/courses", "Document"],
+    "full-data-03": ["study/grad"]
+  }
+}
